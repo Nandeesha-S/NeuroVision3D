@@ -1,0 +1,23 @@
+# Ignore virtual environment
+venv/
+
+# Ignore large binaries and ML model checkpoints
+*.dll
+*.lib
+*.tar
+*.ckpt
+*.pt
+*.pth
+
+# Ignore raw medical files
+*.nii
+*.nii.gz
+
+# Ignore cache and temp folders
+__pycache__/
+*.pyc
+uploads/
+tmp_nifti/
+
+# Ignore IDE configs
+.vscode/
